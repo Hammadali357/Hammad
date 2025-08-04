@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Mehak ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255, 192, 203, 0.9);
+      border-radius: 25px;
+      padding: 35px 45px;
+      box-shadow: 0 10px 30px rgba(255, 105, 180, 0.6);
+      max-width: 500px;
+      text-align: center;
+      position: relative;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      font-size: 2rem;
+      animation: beat 1s infinite;
+    }
+
+    button {
+      background: white;
+      color: #ff1493;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 8px 15px rgba(255, 105, 180, 0.4);
+      transition: background 0.3s ease;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #ff69b4;
+      color: white;
+    }
+
+    .message {
+      margin-top: 25px;
+      font-size: 1.2rem;
+      font-style: italic;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: opacity 0.8s ease, max-height 0.8s ease;
+    }
+
+    .message.show {
+      opacity: 1;
+      max-height: 300px;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>This is for you, Mehak <span class="heart">❤️</span></h1>
+    <button id="revealBtn">Open Message</button>
+    <div class="message" id="hiddenMessage">
+      <p> to the one whom my soul kept searching for,
+
+I wanted to write a letter, but didn't get enough time. I want to tell you that I enjoy your teasing, sometimes I take them seriously and get worried, Honestly I my self remain quite serious most of the time, but I like the way you are I want you to remain same. I mean keep doing this and be Happy.&#128522; on that day I took it serious, later I realised that you might have thought to stop teasing me or having fun with me. I wanted to speak up about it yesterday, however, I forgot when we got busy in our conversation. and you were looking gorgeous yesterday.&#128525;
+I love you Mehak.
+💖</p>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('revealBtn');
+    const msg = document.getElementById('hiddenMessage');
+
+    btn.addEventListener('click', () => {
+      msg.classList.toggle('show');
+      btn.textContent = msg.classList.contains('show') ? 'Hide Message' : 'Open Message';
+    });
+  </script>
+</body>
+</html>
